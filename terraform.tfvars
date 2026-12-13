@@ -1,2 +1,5 @@
+aws_region = "us-east-1"
 vpc_cidr   = "10.0.0.0/16"
-bucket_name = "dhamu-jenkins-infra-demo-2026"
+vpc-cidr2  = "10.1.0.0/16"
+vpc1_name  = "my-vpc-1"
+vpc2_name  = "my-vpc-2"
