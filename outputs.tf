@@ -1,5 +1,9 @@
-aws_region = "us-east-1"
-vpc_cidr   = "10.0.0.0/16"
-vpc-cidr2  = "10.1.0.0/16"
-vpc1_name  = "my-vpc-1"
-vpc2_name  = "my-vpc-2"
+output "vpc1_id" {
+  description = "ID of the first VPC"
+  value       = aws_vpc.my-vpc.id
+}
+
+output "vpc2_id" {
+  description = "ID of the second VPC"
+  value       = aws_vpc.my-vpc2.id
+}
