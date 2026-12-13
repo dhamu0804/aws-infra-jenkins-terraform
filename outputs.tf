@@ -1,7 +1,5 @@
-output "vpc_id" {
-  value = aws_vpc.my_vpc.id
-}
-
-output "s3_bucket_name" {
-  value = aws_s3_bucket.my_bucket.bucket
-}
+aws_region = "us-east-1"
+vpc_cidr   = "10.0.0.0/16"
+vpc-cidr2  = "10.1.0.0/16"
+vpc1_name  = "my-vpc-1"
+vpc2_name  = "my-vpc-2"
