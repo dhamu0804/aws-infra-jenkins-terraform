@@ -1,23 +1,25 @@
-variable "vpc_cidr"{
-    description = "The CIDR block for the VPC"
-    type        = string
-    default     = "10.0.0.0/24"
+variable "aws_region" {
+  description = "AWS region for deploying resources"
+  type        = string
+  default     = "us-east-1"
 }
 
-variable "vpc-cidr2"{
-    description = "The CIDR block for the VPC"
-    type        = string
-    default     = "10.0.1.0/16"
+variable "vpc_cidr" {
+  description = "CIDR block for the first VPC"
+  type        = string
 }
 
-variable "vpc1_name"{
-    description = "The name of the VPC"
-    type        = string
-    default     = "my-vpc"
+variable "vpc-cidr2" {
+  description = "CIDR block for the second VPC"
+  type        = string
 }
 
-variable "vpc2_name"{
-    description = "The name of the VPC"
-    type        = string
-    default     = "my-vpc2"
+variable "vpc1_name" {
+  description = "Name tag for the first VPC"
+  type        = string
+}
+
+variable "vpc2_name" {
+  description = "Name tag for the second VPC"
+  type        = string
 }
