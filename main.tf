@@ -1,3 +1,4 @@
+*/
 resource "aws_vpc" "my-vpc" {
   cidr_block = var.vpc_cidr
   tags = {
@@ -11,3 +12,4 @@ resource "aws_vpc" "my-vpc2" {
     Name = var.vpc2_name
   }
 }
+/*
